@@ -1,0 +1,11 @@
+# a = ('yuwen', 25,[4,6,9], ['d','k'], 'yuanzu')
+
+a = (11,25,69,86,34)
+print('yuwen在a字符串中存在吗？：',(10 in a))
+print('d在a字符串中存在吗？：',(15 in a))
+print('o在a字符串中不存在吗？：',(12 not in a))
+print('len()', len(a) )
+print('max()', max(a) )
+print('min()', min(a) )
+print('a.index()',a.index(69) )
+print('a.count()',a.count(34))
